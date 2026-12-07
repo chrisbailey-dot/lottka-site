@@ -17,7 +17,7 @@ def page(**kw):
 page(
     path="/compare/",
     title="Compare recruitment CRMs: Lottka vs Bullhorn, Crelate and more",
-    description="How Lottka compares with the recruitment CRMs and outreach tools agencies use most: price, contract and what each one does.",
+    description="How Lottka compares with the recruitment CRMs agencies use most: price, contract and what each one does.",
     crumb="Compare",
     h1="Compare Lottka with other recruitment software",
     body=f"""
@@ -27,7 +27,6 @@ page(
 <li><a href="/compare/bullhorn/"><strong>Lottka vs Bullhorn</strong><span>The best-known agency ATS against a CRM that also finds the work.</span></a></li>
 <li><a href="/compare/recruit-crm/"><strong>Lottka vs Recruit CRM</strong><span>Two CRM and ATS products with published prices.</span></a></li>
 <li><a href="/compare/crelate/"><strong>Lottka vs Crelate</strong><span>Recruiting CRM with annual plans against month-by-month seats.</span></a></li>
-<li><a href="/compare/sourcewhale/"><strong>Lottka vs SourceWhale</strong><span>An outreach layer on top of your ATS, or outreach inside it.</span></a></li>
 <li><a href="/compare/atlas/"><strong>Lottka vs Atlas</strong><span>Two newer recruitment platforms, priced very differently.</span></a></li>
 </ul>
 <p>Want the whole market on one page? Read <a href="/guides/recruitment-crm-pricing/">what recruitment CRMs cost in 2026</a>.</p>
@@ -138,40 +137,6 @@ page(
 """,
     faq=[
         ("How much does Crelate cost?", "Crelate lists Essentials at $85 a user a month paid annually (up to 2 users) and Business at $119 a user a month. Business Plus is priced on quote."),
-    ],
-)
-
-# ---------------------------------------------------------------- SourceWhale
-page(
-    path="/compare/sourcewhale/",
-    title="SourceWhale alternative · outreach inside your recruitment CRM · Lottka",
-    description="Lottka vs SourceWhale: outreach built into the CRM and ATS instead of a separate tool on top. Lottka is from £49 a seat a month.",
-    crumbs=[("Compare", "/compare/")],
-    crumb="SourceWhale",
-    h1="Lottka vs SourceWhale: outreach inside the CRM",
-    body=f"""
-<p class="sub">Checked {CHECKED}.</p>
-<p>SourceWhale is an outreach tool that sits on top of your ATS: you keep paying for the ATS and add SourceWhale per seat for sequences. Lottka is the ATS and CRM, with outreach and business development in the same system, so there is one record and one bill.</p>
-<h2>Price</h2>
-<div class="table"><table>
-<tr><th></th><th>Lottka</th><th>SourceWhale</th></tr>
-<tr><td>Published price</td><td>From £49 a seat a month for the CRM and ATS</td><td>Not published; quoted after a demo</td></tr>
-<tr><td>What you also pay for</td><td>Outreach and business development as add-ons</td><td>Your ATS, separately</td></tr>
-</table></div>
-<p class="note">Third-party pricing sites put SourceWhale at roughly $200 to $290 a user a month. That is an estimate, not a SourceWhale figure.</p>
-<h2>Where Lottka is different</h2>
-<ul>
-<li>One system: candidates, clients, outreach and replies on the same record, not synced between two.</li>
-<li>Emails written in your own writing style, learned from your sent mail, and sent from your own mailbox.</li>
-<li>Business development built in: who is hiring in your market and the hiring manager to contact.</li>
-<li>Candidate floats with the CV formatted in your branding attached.</li>
-</ul>
-<h2>When SourceWhale may suit you better</h2>
-<p>If you are staying on your current ATS and only want a sequencing tool on top, SourceWhale is built for exactly that.</p>
-""",
-    faq=[
-        ("Is SourceWhale an ATS?", "No. SourceWhale is an outreach and sequencing tool that works alongside your ATS. Lottka is the ATS and CRM with outreach inside it."),
-        ("Does SourceWhale publish its prices?", "No. Its pricing is quoted after a demo."),
     ],
 )
 
@@ -330,7 +295,7 @@ page(
 <tr><td>Loxo</td><td>$149 (Core, billed annually)</td><td>Professional and Enterprise on quote</td><td>Sourcing credits sold separately</td></tr>
 </table></div>
 <h2>Vendors that don't publish prices</h2>
-<p>Atlas and SourceWhale quote after a demo. Atlas sells per-user licences on yearly contracts. SourceWhale is an outreach tool that sits on top of your ATS, so its price comes on top of your CRM's.</p>
+<p>Atlas quotes after a demo and sells per-user licences on yearly contracts. Standalone outreach tools that sit on top of an ATS are usually quoted after a demo too, and their price comes on top of your CRM's.</p>
 <h2>What to ask before you sign</h2>
 <ol>
 <li>What is the minimum term, and what happens at the end of it? Does it roll month to month or renew for another year?</li>
@@ -345,7 +310,7 @@ page(
 """,
     faq=[
         ("How much does a recruitment CRM cost per user?", "Published entry prices in 2026 run from about £49 to $149 a user a month, with higher tiers up to around $215. Several vendors only quote after a demo."),
-        ("Which recruitment CRMs don't publish their prices?", "Among the better-known names, Atlas and SourceWhale quote after a demo."),
+        ("Which recruitment CRMs don't publish their prices?", "Among the better-known names, Atlas quotes after a demo, as do most standalone outreach tools."),
     ],
 )
 
