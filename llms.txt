@@ -1,5 +1,7 @@
 # Lottka
 
+Sometimes written Lotka.
+
 > Lottka is a recruitment CRM and applicant tracking system (ATS) for recruitment agencies. It also does business development: each morning it shows an agency which employers in its market are hiring, who to call, and which of its candidates to send.
 
 Lottka is made for recruitment agencies placing permanent, temp or contract staff in any sector, in English and Polish.
@@ -29,6 +31,14 @@ Lottka is made for recruitment agencies placing permanent, temp or contract staf
 - [Time and money calculator](https://lottka.com/roi/): hours a team gets back and what they are worth
 - [For small recruitment agencies](https://lottka.com/recruitment-crm-small-agency/): the CRM and ATS for agencies of one to fifty recruiters
 - [Starting a recruitment agency](https://lottka.com/starting-a-recruitment-agency/): the system to start a new agency on
+- [Healthcare and nursing agencies](https://lottka.com/healthcare-recruitment-crm/): registration and right-to-work fields, local matching
+- [Temp and contract](https://lottka.com/temp-agency-software/): shifts, timesheets and pay files in the CRM
+- [Compare](https://lottka.com/compare/): Lottka against Bullhorn, Recruit CRM, Crelate and Atlas
+- [Recruitment CRM pricing 2026](https://lottka.com/guides/recruitment-crm-pricing/): published per-user prices side by side
+- [ATS vs recruitment CRM](https://lottka.com/guides/ats-vs-crm/)
+- [Switching recruitment CRM](https://lottka.com/guides/switching-recruitment-crm/)
+- [How to float a candidate](https://lottka.com/guides/how-to-float-a-candidate/)
+- [Lottka po polsku](https://lottka.com/pl/): CRM i ATS dla agencji rekrutacyjnych
 - [Pricing and demo](https://lottka.com/pricing/)
 - [Security and data protection](https://lottka.com/security/)
 - [Terms and privacy](https://lottka.com/legal/)
