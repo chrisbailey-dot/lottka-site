@@ -18,6 +18,7 @@ Lottka is made for recruitment agencies placing permanent, temp or contract staf
 - Job advertising to the agency's own jobs page, Google for Jobs and job board feeds
 - Temp and contract: shifts, bookings, timesheets and pay files
 - Chrome extension that saves people from LinkedIn or any web page
+- Connects to Claude and ChatGPT (MCP connector with one sign-in, included in every seat): ask about clients, candidates and jobs, and draft floats for approval
 
 ## Common questions
 
