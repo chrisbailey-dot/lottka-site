@@ -169,34 +169,6 @@ page(
 """,
 )
 
-# ---------------------------------------------------------------- healthcare
-page(
-    path="/healthcare-recruitment-crm/",
-    title="Healthcare and nursing recruitment CRM and ATS · Lottka",
-    description="A recruitment CRM and ATS for healthcare and nursing agencies: registration and right-to-work fields, local matching, floats with branded CVs. From £49 a seat.",
-    crumb="Healthcare agencies",
-    h1="The recruitment CRM for healthcare and nursing agencies",
-    body="""
-<p class="sub">Built by a nurse recruiter of 21 years, and used every day on a nursing desk.</p>
-<p>General recruitment software treats a nurse like any other candidate. Healthcare agencies need to know at a glance who is registered, who has the right to work, where they will actually travel to, and which wards and hospitals are hiring. Lottka was built on a nursing desk first, so those things are on the record rather than in a notes field.</p>
-<h2>Registration and right to work on the record</h2>
-<p>Professional registration and right to work are their own fields, shown in the candidate list and on the formatted CV, so you can see who is ready to place. Right-to-work options include citizens, permanent residents, working visas and candidates needing sponsorship. Needing sponsorship is flagged, not a block: some employers sponsor.</p>
-<h2>Matching that respects geography</h2>
-<p>Candidates are matched to jobs by where they want to work, not just where they live now, so a nurse is not floated to a hospital four hundred kilometres away.</p>
-<h2>Know which hospitals are hiring</h2>
-<p>Lottka watches hospital and health-service careers pages and job boards and shows you, each morning, who is hiring, how long each role has been open and who to call.</p>
-<h2>Floats in minutes</h2>
-<p>Pick a candidate and Lottka suggests the jobs and contacts that fit, then writes the float in your own style with the CV formatted in your branding, named or blind.</p>
-<h2>Temp and agency shifts</h2>
-<p>Shifts, bookings, timesheets and pay files sit in the same system for agencies running temp and locum work.</p>
-""",
-    faq=[
-        ("Does Lottka work for nursing agencies?", "Yes. It was built and is used on a nursing recruitment desk, with registration and right-to-work fields, local matching and nursing-format CVs."),
-        ("Can it handle international nurses who need sponsorship?", "Yes. Right to work and sponsorship are their own fields. Needing sponsorship is shown as a flag, not a block, because some employers sponsor."),
-        ("How much does it cost?", "From £49 a seat a month for the CRM and ATS. Business development, outreach and temp are added separately."),
-    ],
-)
-
 # ---------------------------------------------------------------- temp
 page(
     path="/temp-agency-software/",
