@@ -14,6 +14,7 @@ Lottka is made for recruitment agencies placing permanent, temp or contract staf
 - Email outreach and candidate floats written in the recruiter's own style, sent from their own mailbox
 - Meeting notes written up from the call
 - Reference checking
+- E-signing: terms of business, contracts and candidate forms signed online, with a certificate page
 - CV formatting in the agency's branding, with blind versions
 - Job advertising to the agency's own jobs page, Google for Jobs and job board feeds
 - Temp and contract: shifts, bookings, timesheets and pay files
