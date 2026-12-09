@@ -107,7 +107,7 @@ NAV = {
 }
 
 FOOT = {
-    "en": [("/recruitment-crm-small-agency/", "For small agencies"), ("/healthcare-recruitment-crm/", "Healthcare agencies"),
+    "en": [("/recruitment-crm-small-agency/", "For small agencies"),
            ("/temp-agency-software/", "Temp and contract"), ("/compare/", "Compare"), ("/guides/", "Guides"),
            ("/pl/", "Polski"), ("/legal/", "Terms and privacy"), ("/security/", "Security"),
            ("mailto:hello@lottka.com", "hello@lottka.com")],
