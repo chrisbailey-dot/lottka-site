@@ -101,14 +101,14 @@ FLOCK = """  <svg width="0" height="0" style="position:absolute" aria-hidden="tr
 LOGO = '<a class="logo" href="/" aria-label="Lottka home"><svg viewBox="12 10 96 52" aria-hidden="true"><use href="#flock"/></svg><span class="wordmark">lottka</span></a>'
 
 NAV = {
-    "en": [("/guides/", "Guides"), ("/compare/", "Compare"), ("/pricing/", "Pricing"),
+    "en": [("/videos/", "Videos"), ("/guides/", "Guides"), ("/compare/", "Compare"), ("/pricing/", "Pricing"),
            (DEMO, "Book a demo"), ("https://app.lottka.com/login", "Log in")],
     "pl": [("/", "English"), (DEMO, "Umów prezentację"), ("https://app.lottka.com/login", "Zaloguj się")],
 }
 
 FOOT = {
     "en": [("/recruitment-crm-small-agency/", "For small agencies"),
-           ("/temp-agency-software/", "Temp and contract"), ("/compare/", "Compare"), ("/guides/", "Guides"),
+           ("/temp-agency-software/", "Temp and contract"), ("/compare/", "Compare"), ("/guides/", "Guides"), ("/videos/", "Videos"),
            ("/pl/", "Polski"), ("/legal/", "Terms and privacy"), ("/security/", "Security"),
            ("mailto:hello@lottka.com", "hello@lottka.com")],
     "pl": [("/", "English"), ("/legal/", "Regulamin i prywatność"), ("/security/", "Bezpieczeństwo"),
@@ -233,6 +233,15 @@ def write_sitemap():
         ("/uk/terms/", "2026-11-02"), ("/us/privacy/", "2026-11-19"), ("/us/terms/", "2026-11-19"),
     ]
     rows = existing + [(p["path"], p.get("modified", TODAY)) for p in PAGES]
+    try:  # the video library (tools/videos) keeps its pages in the sitemap too
+        import importlib.util
+        vb = os.path.join(os.path.dirname(__file__), "..", "videos", "build.py")
+        spec = importlib.util.spec_from_file_location("video_build", vb)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        rows += mod.sitemap_rows()
+    except FileNotFoundError:
+        pass
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     out += ['  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>' % (SITE, path, lm) for path, lm in rows]
     out.append("</urlset>")

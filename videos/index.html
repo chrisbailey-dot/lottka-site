@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lottka video guides: the recruitment CRM and ATS in short videos</title>
+  <meta name="description" content="Short videos of everything Lottka does: finding business, floats, CV formatting, outreach, temp and contract, placements and setup.">
+  <link rel="canonical" href="https://lottka.com/videos/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lottka">
+  <meta property="og:title" content="Lottka video guides: the recruitment CRM and ATS in short videos">
+  <meta property="og:description" content="Short videos of everything Lottka does: finding business, floats, CV formatting, outreach, temp and contract, placements and setup.">
+  <meta property="og:url" content="https://lottka.com/videos/">
+  <meta property="og:image" content="https://lottka.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#13202e">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Lottka",
+     "item": "https://lottka.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Videos",
+     "item": "https://lottka.com/videos/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <style>
+    @font-face { font-family: "Inter"; font-weight: 100 900; font-display: swap; src: url("/fonts/inter-latin.woff2") format("woff2"); }
+    @font-face { font-family: "Sora"; font-weight: 100 800; font-display: swap; src: url("/fonts/sora-latin.woff2") format("woff2"); }
+    :root {
+      --navy: #13202e; --navy-2: #1b2b3d; --amber: #e2a33a; --amber-ink: #8a5a10; --slate: #3c4a5a;
+      --mist: #c9d3dd; --cream: #f5f2ec; --page: #f7f5f0; --line: #e1ddd3; --muted: #4a5868;
+      --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      --display: "Sora", var(--font);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--page); color: var(--navy); font: 17px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 6px; }
+    .wrap { width: min(1120px, 100%); margin: 0 auto; padding: 0 24px; }
+    .narrow { width: min(820px, 100%); }
+    h1, h2, h3 { font-family: var(--display); letter-spacing: -0.03em; line-height: 1.15; text-wrap: balance; }
+    .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+    .logo svg { width: 40px; height: auto; overflow: visible; }
+    .wordmark { font-family: var(--display); font-weight: 700; font-size: 23px; letter-spacing: -0.035em; line-height: 1; }
+    .bird { stroke-width: 0.6; stroke-linejoin: round; }
+    .lead { fill: var(--amber); stroke: var(--amber); }
+    .mid { fill: var(--cream); stroke: var(--cream); }
+    .rear { fill: var(--mist); stroke: var(--mist); }
+    .top { background: var(--navy); color: var(--cream); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; flex-wrap: wrap; }
+    .nav .links { display: flex; gap: 6px 18px; flex-wrap: wrap; align-items: center; }
+    .nav .links a { color: var(--cream); font-weight: 600; font-size: 15px; text-decoration: none; padding: 8px 2px; }
+    .nav .links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    main { padding: 40px 0 72px; }
+    .crumbs { font-size: 14px; color: var(--muted); margin: 0 0 18px; }
+    .crumbs a { color: var(--muted); text-underline-offset: 3px; }
+    .doc h1 { font-size: clamp(30px, 4.4vw, 42px); margin: 0 0 12px; }
+    .doc h2 { font-size: 22px; margin: 40px 0 10px; }
+    .doc h3 { font-size: 18px; margin: 26px 0 6px; }
+    .doc p, .doc li { color: #24323f; }
+    .doc ul, .doc ol { padding-left: 22px; }
+    .doc li { margin: 4px 0; }
+    .doc .sub { color: var(--muted); font-size: 15px; }
+    .doc a { color: var(--amber-ink); text-underline-offset: 3px; }
+    .table { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+    table { border-collapse: collapse; width: 100%; font-size: 15px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+    th { background: var(--cream); font-weight: 600; }
+    tr:last-child td { border-bottom: 0; }
+    .note { color: var(--muted); font-size: 14px; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 24px 0; padding: 0; list-style: none; }
+    .cards li { margin: 0; }
+    .cards a { display: block; height: 100%; padding: 20px 22px; border-radius: 16px; background: #fff; border: 1px solid var(--line); text-decoration: none; color: var(--navy); transition: transform .15s, box-shadow .15s; }
+    .cards a:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgb(19 32 46 / 45%); }
+    .cards strong { display: block; font-family: var(--display); font-size: 18px; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .cards span { color: var(--muted); font-size: 15px; }
+    .cta { margin: 40px 0 0; padding: 24px; border-radius: 16px; background: var(--cream); border: 1px solid var(--line); }
+    .cta p { margin: 0 0 14px; }
+    .button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: var(--navy); color: #fff !important; font-weight: 600; text-decoration: none; }
+    .button:hover { background: var(--navy-2); }
+    footer { padding: 32px 0 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+    footer .row { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: space-between; align-items: center; }
+    footer .legal { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+    footer .legal a { text-decoration: none; }
+    footer .legal a:hover { text-decoration: underline; }
+    footer .company { margin-top: 14px; font-size: 13px; line-height: 1.5; }
+    footer .logo svg { width: 30px; }
+    footer .wordmark { font-size: 18px; color: var(--navy); }
+    footer .mid { fill: var(--navy); stroke: var(--navy); }
+    footer .rear { fill: var(--slate); stroke: var(--slate); }
+    @media (max-width: 600px) { .cards { grid-template-columns: minmax(0, 1fr); } }
+
+    .doc .player { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: var(--navy); margin: 22px 0 8px; box-shadow: 0 24px 60px rgb(19 32 46 / 14%); }
+    .player button { all: unset; cursor: pointer; position: absolute; inset: 0; display: block; }
+    .player img, .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+    .play { position: absolute; left: 50%; top: 50%; width: 80px; height: 80px; margin: -40px 0 0 -40px; border-radius: 50%; background: #e8742c; box-shadow: 0 14px 34px rgb(19 32 46 / 35%); display: grid; place-items: center; transition: transform .15s ease; }
+    .player button:hover .play, .player button:focus-visible .play { transform: scale(1.08); }
+    .play svg { width: 30px; height: 30px; margin-left: 5px; fill: #fff; }
+    .yt-note { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 22px; margin: 18px 0 8px; }
+    .card { display: block; text-decoration: none; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
+    .card:hover, .card:focus-visible { transform: translateY(-2px); box-shadow: 0 14px 30px rgb(19 32 46 / 12%); }
+    .card .thumb { position: relative; aspect-ratio: 16 / 9; background: var(--cream); }
+    .card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .card .len { position: absolute; right: 8px; bottom: 8px; background: rgb(19 32 46 / 85%); color: #fff; font-size: 12px; font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+    .card .txt { padding: 12px 14px 14px; }
+    .card strong { display: block; font-family: var(--display); font-size: 16px; line-height: 1.25; letter-spacing: -0.015em; color: var(--navy); }
+    .card span.s { display: block; font-size: 14px; line-height: 1.45; color: var(--muted); margin-top: 6px; }
+    .doc .group-intro { color: var(--muted); margin: 0; }
+    .transcript p { margin: 0 0 10px; }
+  </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "url": "https://lottka.com/videos/product-tour/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "url": "https://lottka.com/videos/meet-the-goose/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "url": "https://lottka.com/videos/start-your-day/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "url": "https://lottka.com/videos/ask-the-goose/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 5,
+   "url": "https://lottka.com/videos/find-leads/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 6,
+   "url": "https://lottka.com/videos/market-watch/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 7,
+   "url": "https://lottka.com/videos/win-it-retained/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 8,
+   "url": "https://lottka.com/videos/sales-agent/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 9,
+   "url": "https://lottka.com/videos/candidates-and-matching/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 10,
+   "url": "https://lottka.com/videos/the-float/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 11,
+   "url": "https://lottka.com/videos/inbox-applications/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 12,
+   "url": "https://lottka.com/videos/chrome-extension/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 13,
+   "url": "https://lottka.com/videos/cv-formatting/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 14,
+   "url": "https://lottka.com/videos/reference-checking/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 15,
+   "url": "https://lottka.com/videos/cv-notes-references/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 16,
+   "url": "https://lottka.com/videos/job-advertising/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 17,
+   "url": "https://lottka.com/videos/outreach/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 18,
+   "url": "https://lottka.com/videos/replies/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 19,
+   "url": "https://lottka.com/videos/your-writing-style/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 20,
+   "url": "https://lottka.com/videos/meeting-notes/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 21,
+   "url": "https://lottka.com/videos/placements-and-invoicing/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 22,
+   "url": "https://lottka.com/videos/temp-and-contract/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 23,
+   "url": "https://lottka.com/videos/introductions-and-fee-protection/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 24,
+   "url": "https://lottka.com/videos/desks-and-moving-in/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 25,
+   "url": "https://lottka.com/videos/connect-your-ai-assistant/"
+  }
+ ]
+}
+  </script>
+  <script src="/js/consent.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="bird" d="M-10 2 Q-5 -5 0 0 Q5 -5 10 2 Q5 -2 0 3 Q-5 -2 -10 2 Z"/>
+      <g id="flock">
+        <use href="#bird" class="bird rear" transform="translate(27 54) scale(1.1)"/>
+        <use href="#bird" class="bird rear" transform="translate(93 54) scale(1.1)"/>
+        <use href="#bird" class="bird mid" transform="translate(43 38) scale(1.3)"/>
+        <use href="#bird" class="bird mid" transform="translate(77 38) scale(1.3)"/>
+        <use href="#bird" class="bird lead" transform="translate(60 22) scale(1.5)"/>
+      </g>
+    </defs>
+  </svg>
+  <header class="top">
+    <div class="wrap">
+      <nav class="nav" aria-label="Main">
+        <a class="logo" href="/" aria-label="Lottka home"><svg viewBox="12 10 96 52" aria-hidden="true"><use href="#flock"/></svg><span class="wordmark">lottka</span></a>
+        <div class="links">
+          <a href="/videos/">Videos</a>
+          <a href="/guides/">Guides</a>
+          <a href="/compare/">Compare</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="https://calendar.app.google/Fbe5bd1yNLAABrwk7" target="_blank" rel="noopener">Book a demo</a>
+          <a href="https://app.lottka.com/login">Log in</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+<p class="crumbs"><a href="/">Lottka</a> · Videos</p>
+<article class="doc">
+<h1>Video guides</h1>
+<p class="sub">Short videos of what Lottka does, each under a minute, plus the full product tour. Pick a topic, or start with the tour.</p>
+<h2 id="start">Start here</h2>
+<p class="group-intro">The whole system in a few minutes, and where to get help.</p>
+<div class="grid"><a class="card" href="/videos/product-tour/"><div class="thumb"><picture><source srcset="/img/product-tour.webp" type="image/webp"><img src="/img/product-tour.jpg" width="1280" height="720" alt="" loading="lazy"></picture><span class="len">2:56</span></div><div class="txt"><strong>Lottka product tour</strong><span class="s">Everything Lottka does in under three minutes, from who&#x27;s hiring to the placement.</span></div></a>
+<a class="card" href="/videos/meet-the-goose/"><div class="thumb"><picture><source srcset="/img/videos/meet-the-goose.webp" type="image/webp"><img src="/img/videos/meet-the-goose.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:46</span></div><div class="txt"><strong>Meet the goose: one recruitment CRM instead of eight tools</strong><span class="s">Why Lottka puts the CRM, CV formatting, references, outreach and more in one place.</span></div></a>
+<a class="card" href="/videos/start-your-day/"><div class="thumb"><picture><source srcset="/img/videos/start-your-day.webp" type="image/webp"><img src="/img/videos/start-your-day.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:19</span></div><div class="txt"><strong>Start your day knowing who to call</strong><span class="s">Lottka opens on Today with your next three things: who to call, why, and which candidate to offer.</span></div></a>
+<a class="card" href="/videos/ask-the-goose/"><div class="thumb"><picture><source srcset="/img/videos/ask-the-goose.webp" type="image/webp"><img src="/img/videos/ask-the-goose.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:39</span></div><div class="txt"><strong>Any problems? Ask the goose</strong><span class="s">Help from any screen: answers from Lottka&#x27;s own guides, a marked-up screenshot, or a person by email.</span></div></a></div>
+<h2 id="business">Finding business</h2>
+<p class="group-intro">Who is hiring, who to call, and how to win the work.</p>
+<div class="grid"><a class="card" href="/videos/find-leads/"><div class="thumb"><picture><source srcset="/img/videos/find-leads.webp" type="image/webp"><img src="/img/videos/find-leads.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:16</span></div><div class="txt"><strong>Find new vacancies every day</strong><span class="s">Describe the roles you fill once, and Lottka brings you new vacancies with the person to contact.</span></div></a>
+<a class="card" href="/videos/market-watch/"><div class="thumb"><picture><source srcset="/img/videos/market-watch.webp" type="image/webp"><img src="/img/videos/market-watch.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:21</span></div><div class="txt"><strong>See which employers are struggling to hire</strong><span class="s">Market watch shows which employers can&#x27;t fill their jobs, so you know who is hiring and who to call.</span></div></a>
+<a class="card" href="/videos/win-it-retained/"><div class="thumb"><picture><source srcset="/img/videos/win-it-retained.webp" type="image/webp"><img src="/img/videos/win-it-retained.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:20</span></div><div class="txt"><strong>Win retained recruitment work</strong><span class="s">Find the vacancies worth pitching as retained, get a call script, practise it and price it four ways.</span></div></a>
+<a class="card" href="/videos/sales-agent/"><div class="thumb"><picture><source srcset="/img/videos/sales-agent.webp" type="image/webp"><img src="/img/videos/sales-agent.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:19</span></div><div class="txt"><strong>A sales agent that works your recruitment desk</strong><span class="s">It asks your candidates what they want next, floats the ones who say yes, and chases the floats.</span></div></a></div>
+<h2 id="candidates">Candidates and floats</h2>
+<p class="group-intro">Getting candidates in, presenting them well, and sending them out.</p>
+<div class="grid"><a class="card" href="/videos/candidates-and-matching/"><div class="thumb"><picture><source srcset="/img/videos/candidates-and-matching.webp" type="image/webp"><img src="/img/videos/candidates-and-matching.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:24</span></div><div class="txt"><strong>Candidates, clients and matching in one recruitment CRM and ATS</strong><span class="s">Clients, contacts, candidates, jobs and placements in one place, with candidates matched to live vacancies.</span></div></a>
+<a class="card" href="/videos/the-float/"><div class="thumb"><picture><source srcset="/img/videos/the-float.webp" type="image/webp"><img src="/img/videos/the-float.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:22</span></div><div class="txt"><strong>Float a candidate in your own writing style</strong><span class="s">Lottka finds the employers most likely to want your candidate and drafts the float for you to check and send.</span></div></a>
+<a class="card" href="/videos/inbox-applications/"><div class="thumb"><picture><source srcset="/img/videos/inbox-applications.webp" type="image/webp"><img src="/img/videos/inbox-applications.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:17</span></div><div class="txt"><strong>Turn emailed CVs into candidates in one click</strong><span class="s">CVs emailed to you show up as Inbox applications. One click adds the candidate with a call task for today.</span></div></a>
+<a class="card" href="/videos/chrome-extension/"><div class="thumb"><picture><source srcset="/img/videos/chrome-extension.webp" type="image/webp"><img src="/img/videos/chrome-extension.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:24</span></div><div class="txt"><strong>Save people from LinkedIn to your CRM in one click</strong><span class="s">Save to Lottka adds the person you&#x27;re looking at, on LinkedIn or any website, as a contact or candidate.</span></div></a>
+<a class="card" href="/videos/cv-formatting/"><div class="thumb"><picture><source srcset="/img/videos/cv-formatting.webp" type="image/webp"><img src="/img/videos/cv-formatting.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:17</span></div><div class="txt"><strong>CV formatting in your agency&#x27;s branding</strong><span class="s">Drop in any CV and get it back in your branding, or blind, ready to export or attach to a float.</span></div></a>
+<a class="card" href="/videos/reference-checking/"><div class="thumb"><picture><source srcset="/img/videos/reference-checking.webp" type="image/webp"><img src="/img/videos/reference-checking.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:15</span></div><div class="txt"><strong>Reference checking without the phone tag</strong><span class="s">Referees answer a form online, and the finished report is filed on the candidate.</span></div></a>
+<a class="card" href="/videos/cv-notes-references/"><div class="thumb"><picture><source srcset="/img/videos/cv-notes-references.webp" type="image/webp"><img src="/img/videos/cv-notes-references.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:23</span></div><div class="txt"><strong>CV formatting, meeting notes and reference checks in one place</strong><span class="s">Three jobs that normally need three separate tools, done from the candidate record.</span></div></a>
+<a class="card" href="/videos/job-advertising/"><div class="thumb"><picture><source srcset="/img/videos/job-advertising.webp" type="image/webp"><img src="/img/videos/job-advertising.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:15</span></div><div class="txt"><strong>Advertise a job with one post</strong><span class="s">One post goes to your jobs page, Google for Jobs and the job board feeds, and applications land on the shortlist.</span></div></a></div>
+<h2 id="outreach">Outreach and clients</h2>
+<p class="group-intro">Sequences, replies and client meetings, written in your own style.</p>
+<div class="grid"><a class="card" href="/videos/outreach/"><div class="thumb"><picture><source srcset="/img/videos/outreach.webp" type="image/webp"><img src="/img/videos/outreach.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:20</span></div><div class="txt"><strong>Outreach sequences written in your own style</strong><span class="s">As many steps as you need, from the mailbox you choose, and the follow-ups stop when someone replies.</span></div></a>
+<a class="card" href="/videos/replies/"><div class="thumb"><picture><source srcset="/img/videos/replies.webp" type="image/webp"><img src="/img/videos/replies.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:20</span></div><div class="txt"><strong>Outreach replies read and answered for you</strong><span class="s">Every reply is read and labelled, and the ones that need an answer have one written in your style.</span></div></a>
+<a class="card" href="/videos/your-writing-style/"><div class="thumb"><picture><source srcset="/img/videos/your-writing-style.webp" type="image/webp"><img src="/img/videos/your-writing-style.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:17</span></div><div class="txt"><strong>Emails that sound like you: writing style and templates</strong><span class="s">Lottka learns how you write from your sent emails, so floats, outreach and replies sound like you.</span></div></a>
+<a class="card" href="/videos/meeting-notes/"><div class="thumb"><picture><source srcset="/img/videos/meeting-notes.webp" type="image/webp"><img src="/img/videos/meeting-notes.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:15</span></div><div class="txt"><strong>Meeting notes written up for you</strong><span class="s">After a client meeting you get a short summary and the next steps, filed on the right client.</span></div></a></div>
+<h2 id="money">Placements, temp and fees</h2>
+<p class="group-intro">From placed to invoiced, shifts to timesheets, and protecting your fee.</p>
+<div class="grid"><a class="card" href="/videos/placements-and-invoicing/"><div class="thumb"><picture><source srcset="/img/videos/placements-and-invoicing.webp" type="image/webp"><img src="/img/videos/placements-and-invoicing.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:18</span></div><div class="txt"><strong>From placed to invoiced in one place</strong><span class="s">Move the candidate to Placed, add the start date and fee, and send the invoice in your own numbering.</span></div></a>
+<a class="card" href="/videos/temp-and-contract/"><div class="thumb"><picture><source srcset="/img/videos/temp-and-contract.webp" type="image/webp"><img src="/img/videos/temp-and-contract.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:17</span></div><div class="txt"><strong>Temp and contract: from shift to paid</strong><span class="s">Book shifts, and workers log their own hours, so timesheets, pay and bill line up.</span></div></a>
+<a class="card" href="/videos/introductions-and-fee-protection/"><div class="thumb"><picture><source srcset="/img/videos/introductions-and-fee-protection.webp" type="image/webp"><img src="/img/videos/introductions-and-fee-protection.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:22</span></div><div class="txt"><strong>Protect your recruitment fees: introductions on record</strong><span class="s">Every introduction is logged with the client&#x27;s terms, and Lottka flags a possible fee owed.</span></div></a></div>
+<h2 id="setup">Setting up</h2>
+<p class="group-intro">Desks, moving your data in, and connecting your AI assistant.</p>
+<div class="grid"><a class="card" href="/videos/desks-and-moving-in/"><div class="thumb"><picture><source srcset="/img/videos/desks-and-moving-in.webp" type="image/webp"><img src="/img/videos/desks-and-moving-in.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:19</span></div><div class="txt"><strong>Run every market from one login and bring your data with you</strong><span class="s">Each desk keeps its own clients, candidates and outreach, and your data comes with you when you move in.</span></div></a>
+<a class="card" href="/videos/connect-your-ai-assistant/"><div class="thumb"><picture><source srcset="/img/videos/connect-your-ai-assistant.webp" type="image/webp"><img src="/img/videos/connect-your-ai-assistant.jpg" width="640" height="360" alt="" loading="lazy"></picture><span class="len">0:24</span></div><div class="txt"><strong>Connect Claude or ChatGPT to your recruitment CRM</strong><span class="s">Ask your own AI assistant who is hiring or what&#x27;s on today, and have it add notes, tasks and draft floats.</span></div></a></div>
+<p>You can also watch them all <a href="https://www.youtube.com/channel/UCjKrpdBnOdCpGQyG1_ZC_qQ" target="_blank" rel="noopener">on YouTube</a>.</p>
+
+<div class="cta"><p>See it on your own market: we set up your sector before a 20-minute call, so you see real employers hiring.</p><a class="button" href="https://calendar.app.google/Fbe5bd1yNLAABrwk7" target="_blank" rel="noopener">Book a demo</a></div>
+</article>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="row">
+        <a class="logo" href="/" aria-label="Lottka home"><svg viewBox="12 10 96 52" aria-hidden="true"><use href="#flock"/></svg><span class="wordmark">lottka</span></a>
+        <nav class="legal" aria-label="More">
+          <a href="/recruitment-crm-small-agency/">For small agencies</a>
+          <a href="/temp-agency-software/">Temp and contract</a>
+          <a href="/compare/">Compare</a>
+          <a href="/guides/">Guides</a>
+          <a href="/videos/">Videos</a>
+          <a href="/pl/">Polski</a>
+          <a href="/legal/">Terms and privacy</a>
+          <a href="/security/">Security</a>
+          <a href="mailto:hello@lottka.com">hello@lottka.com</a>
+        </nav>
+      </div>
+      <p class="company"><a href="/legal/#company">Company details</a></p>
+    </div>
+  </footer>
+<script>
+  document.querySelectorAll('.player button[data-yt]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0';
+      f.title = b.dataset.title;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      b.replaceWith(f);
+    });
+  });
+</script>
+</body>
+</html>
