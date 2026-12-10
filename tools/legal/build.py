@@ -134,6 +134,7 @@ def page(title: str, description: str, body: str, rel: str) -> str:
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <style>{STYLE}</style>
+  <script src="/js/consent.js" defer></script>
 </head>
 <body>
   {SYMBOL}

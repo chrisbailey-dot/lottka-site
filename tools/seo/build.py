@@ -181,6 +181,7 @@ def render(p):
 {schema(p)}
   </script>
   <style>{STYLE}</style>
+  <script src="/js/consent.js" defer></script>
 </head>
 <body>
 {FLOCK}
