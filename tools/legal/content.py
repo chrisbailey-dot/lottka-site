@@ -353,7 +353,8 @@ It does not cover the contacts, candidates and emails that our customers keep in
 | Billing details: subscription, plan and number of users, invoices, billing country (Stripe holds card and payment details) | To charge for Lottka and keep tax records | Contract; legal obligation | 5 years after the end of the tax year, as Polish tax law requires |
 | Security records: sign-ins, browser, IP address, audit trail of actions | To protect accounts, investigate misuse and show accountability | Legitimate interests | The audit trail is kept with the account; rate-limit counters for one day |
 | Usage: which areas of Lottka a user opened each day | To improve Lottka | Legitimate interests | While the account is open |
-| Website visits: IP address and browser, in our web host's server logs (lottka.com sets no cookies) | To deliver the website and keep it secure | Legitimate interests | As long as GitHub keeps its server logs, under its own privacy statement |
+| Website visits: IP address and browser, in our web host's server logs | To deliver the website and keep it secure | Legitimate interests | As long as GitHub keeps its server logs, under its own privacy statement |
+| Ad measurement on lottka.com, only if you accept cookies: pages visited, clicks on Book a demo, and Google and LinkedIn cookie identifiers | To see which of our ads bring visitors and demo requests, and to show our ads again to people who visited | Consent | As long as Google and LinkedIn keep it under their own terms; you can withdraw at any time |
 | Demo requests: name, work email, agency, team size, message | To reply and arrange a demo | Legitimate interests | 24 months, or sooner on request |
 | Business contacts we approach: name, job title, work email, company, where we found it | To offer Lottka to recruitment businesses | Legitimate interests; consent where the law requires it | Until you object, or 24 months without contact |
 | Support emails | To answer you | Contract; legitimate interests | 24 months |
@@ -363,14 +364,15 @@ It does not cover the contacts, candidates and emails that our customers keep in
 - **Hetzner Online GmbH**, which hosts Lottka in Finland (EU).
 - **GitHub, Inc.**, which hosts the lottka.com website in the United States and sees the network details of its visitors.
 - **Stripe**, our payment provider, which takes payment on our behalf. Stripe processes payment data as an independent controller under its own privacy notice.
-- **Google**, which runs our own email.
+- **Google**, which runs our own email and, if you accept cookies on lottka.com, measures our advertising (Google Analytics and Google Ads).
+- **LinkedIn**, which, if you accept cookies on lottka.com, measures our LinkedIn advertising (LinkedIn Insight Tag).
 - **Anthropic**, our AI provider, for the AI features you use: drafting, summaries, call scripts and classification. What it receives from a connected Google account is limited as described under "Google user data" below.
 
 We also share data where the law requires it. We never sell personal data.
 
 ## Transfers outside Europe
 
-Our customer account data is held in the EU. Where any processing takes place outside the EU and UK (for example by Anthropic, or by GitHub for website visits, in the United States), it is protected by standard contractual clauses or the EU-US Data Privacy Framework and, for UK data, the UK addendum or the UK extension to them.
+Our customer account data is held in the EU. Where any processing takes place outside the EU and UK (for example by Anthropic, by GitHub for website visits, or by Google and LinkedIn for ad measurement, in the United States), it is protected by standard contractual clauses or the EU-US Data Privacy Framework and, for UK data, the UK addendum or the UK extension to them.
 
 ## Google user data
 
@@ -384,7 +386,11 @@ When you connect a Google account, Lottka reads, drafts and sends email, and rea
 
 ## Cookies
 
-Lottka sets only the cookies it needs to keep you signed in and to protect forms. There is no advertising or analytics tracking, and public job pages set no cookies at all.
+The Lottka app sets only the cookies it needs to keep you signed in and to protect forms, and public job pages set no cookies at all.
+
+On lottka.com, Google and LinkedIn ad cookies are used only if you accept them in the cookie banner. They tell us which of our ads lead to visits and demo requests, and let us show our ads again to people who visited. If you reject them, or make no choice, none are set. You can change your choice at any time with the Cookie settings link at the foot of every page.
+
+If you press play on a video on lottka.com, it is played by YouTube in privacy-enhanced mode, under Google's privacy policy. Nothing loads from YouTube until you press play.
 
 ## Your rights
 

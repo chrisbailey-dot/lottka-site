@@ -97,6 +97,17 @@
     .hero h1 { max-width: 980px; margin: 0 auto; font-size: clamp(40px, 6.2vw, 74px); font-weight: 700; line-height: 1.04; letter-spacing: -0.035em; }
     .lede { max-width: 720px; margin: 28px auto 0; font-size: 21px; line-height: 1.5; color: var(--slate); }
     .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 36px; }
+    .tour { max-width: 960px; margin: 72px auto 0; text-align: center; }
+    .tour h2 { font-family: var(--display); font-size: clamp(26px, 3.4vw, 38px); letter-spacing: -0.025em; line-height: 1.1; margin: 0 0 10px; }
+    .tour p { color: var(--muted); margin: 0 0 24px; }
+    .tour-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #13202e; box-shadow: 0 30px 80px rgb(19 32 46 / 14%); }
+    .tour-frame button { all: unset; cursor: pointer; position: absolute; inset: 0; display: block; }
+    .tour-frame img, .tour-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+    .tour-play { position: absolute; left: 50%; top: 50%; width: 88px; height: 88px; margin: -44px 0 0 -44px; border-radius: 50%; background: #e8742c; box-shadow: 0 14px 34px rgb(19 32 46 / 35%); display: grid; place-items: center; transition: transform .15s ease; }
+    .tour-frame button:hover .tour-play, .tour-frame button:focus-visible .tour-play { transform: scale(1.08); }
+    .tour-play svg { width: 34px; height: 34px; margin-left: 6px; fill: #fff; }
+    .tour-note { margin-top: 12px; font-size: 13px; color: var(--muted); }
+    @media (max-width: 600px) { .tour { margin-top: 48px; } .tour-play { width: 56px; height: 56px; margin: -28px 0 0 -28px; } .tour-play svg { width: 22px; height: 22px; margin-left: 4px; } }
     .hero-note { margin-top: 18px; font-size: 15px; color: var(--muted); }
 
     /* Product panels */
@@ -217,6 +228,10 @@
     }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
   </style>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Recruitment CRM and ATS that tells you who to call | Lottka product tour","description":"A walk through Lottka, the recruitment CRM and ATS for agencies: who is hiring, who to call, floats written in your own style, and placements.","thumbnailUrl":"https://lottka.com/img/product-tour.jpg","uploadDate":"2026-12-09","duration":"PT2M56S","embedUrl":"https://www.youtube-nocookie.com/embed/zOsaTf6u2xo","contentUrl":"https://www.youtube.com/watch?v=zOsaTf6u2xo"}
+  </script>
+  <script src="/js/consent.js" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -268,6 +283,30 @@
         </div>
       </div>
     </section>
+
+    <section class="tour wrap" aria-labelledby="tour-title">
+      <h2 id="tour-title">See Lottka in under three minutes</h2>
+      <p>A walk through the whole system, from who's hiring to the placement.</p>
+      <div class="tour-frame">
+        <button type="button" data-yt="zOsaTf6u2xo" aria-label="Play the Lottka product tour video (2 minutes 56 seconds)">
+          <picture><source srcset="/img/product-tour.webp" type="image/webp"><img src="/img/product-tour.jpg" width="1280" height="720" alt="Lottka product tour: who's hiring, who to call" loading="lazy"></picture>
+          <span class="tour-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+        </button>
+      </div>
+      <p class="tour-note">Plays from YouTube. <a href="https://www.youtube.com/channel/UCjKrpdBnOdCpGQyG1_ZC_qQ" target="_blank" rel="noopener">More Lottka videos</a></p>
+    </section>
+    <script>
+      document.querySelectorAll('.tour-frame button[data-yt]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var f = document.createElement('iframe');
+          f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0';
+          f.title = 'Lottka product tour';
+          f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+          f.allowFullscreen = true;
+          b.replaceWith(f);
+        });
+      });
+    </script>
 
     <div class="wrap" id="features">
       <section class="feature">
