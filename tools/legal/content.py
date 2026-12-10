@@ -390,6 +390,8 @@ The Lottka app sets only the cookies it needs to keep you signed in and to prote
 
 On lottka.com, Google and LinkedIn ad cookies are used only if you accept them in the cookie banner. They tell us which of our ads lead to visits and demo requests, and let us show our ads again to people who visited. If you reject them, or make no choice, none are set. You can change your choice at any time with the Cookie settings link at the foot of every page.
 
+If you press play on a video on lottka.com, it is played by YouTube in privacy-enhanced mode, under Google's privacy policy. Nothing loads from YouTube until you press play.
+
 ## Your rights
 
 You can ask for access to your data, a copy to take elsewhere, correction, deletion, or for us to restrict how we use it. You can object at any time to processing based on legitimate interests, including all marketing, and every email we send has an unsubscribe link. Where we rely on your consent, you can withdraw it at any time; that does not affect what we did before. Lottka does not make decisions about you based solely on automated processing.
