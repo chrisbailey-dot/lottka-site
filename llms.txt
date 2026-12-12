@@ -23,7 +23,11 @@ Lottka is made for recruitment agencies placing permanent, temp or contract staf
 ## Common questions
 
 - Is Lottka an ATS or a CRM? Both, on one record.
-- Pricing: from £49 a seat a month, on twelve months or month by month.
+- Pricing: £49 a seat a month on a 12-month contract, or £59 a seat month by month, for the CRM and ATS. Extras are priced separately.
+- Phone: click-to-call from the browser, incoming calls on screen, calls logged on the record; works on the agency's own phone system.
+- Mobile: works on phones today (Home Screen web app); iPhone and Android apps coming soon.
+- Sales agent: per-desk automation that asks candidates what they want, answers replies, floats and follows up.
+- Job posting: jobs page on the agency's own website, a page per job for Google, applications onto the job, screening questions, job board feeds.
 - Demo: twenty minutes on a video call, with the agency's own sector set up beforehand.
 
 ## Pages

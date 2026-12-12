@@ -4,7 +4,7 @@ Re-check before changing any figure."""
 
 CHECKED = "December 2026"
 
-LOTTKA_PRICE = "From £49 a seat a month for the CRM and ATS, month by month or on twelve months. Business development, outreach and temp are added separately."
+LOTTKA_PRICE = "£49 a seat a month on a 12-month contract, or £59 a seat month by month, for the CRM and ATS. Business development, outreach and temp are added separately."
 
 PAGES = []
 
@@ -376,5 +376,107 @@ page(
 <p>A call two or three days later turns more floats into conversations than a second email.</p>
 <h2>Doing it faster</h2>
 <p>A good float used to take twenty minutes or more, mostly spent finding who to send it to. Lottka suggests the jobs and contacts that fit a candidate, writes the float in your own style and attaches the CV formatted in your branding.</p>
+""",
+)
+
+
+# ---------------------------------------------------------------- phone
+page(
+    path="/phone/",
+    title="Recruitment CRM with built-in calling | Lottka phone",
+    description="Call candidates and clients from your recruitment CRM. Keep your own number, log every call on the right record and never lose a missed call.",
+    crumb="Phone",
+    h1="Your phone, inside your CRM",
+    body=f"""
+<p class="sub">Click a number in Lottka and it rings. No dialling from a desk phone, no typing the call up afterwards and no hunting for who rang while you were out.</p>
+<h2>Every number is a button</h2>
+<p>Candidates, contacts and clients all have their numbers one click away. The call goes from your browser on a headset, so you stay on the record while you talk.</p>
+<h2>Incoming calls know who is ringing</h2>
+<p>When someone rings your line, a card pops up on whichever Lottka page you have open, with their name taken from their record. Answer it there, or let your desk phone or mobile pick up as normal.</p>
+<h2>Nothing slips</h2>
+<p>Every call is logged once, on the right person. A missed call becomes a call-back task on your list, with their record attached.</p>
+<h2>Keep your number</h2>
+<p>Lottka joins the phone system you already have as one more phone on your line. Your number stays put, nothing is ported and your desk phones carry on ringing. Each desk can have its own line, so your UK desk calls from a UK number and your Australian desk from an Australian one.</p>
+<h2>What it costs</h2>
+<p>Calling from Lottka comes with every seat. {LOTTKA_PRICE}</p>
+""",
+    faq=[
+        ("Can we keep our phone number?", "Yes. Lottka joins the phone system you already use as one more phone on your line. Any hosted phone system that lets you add a SIP device will work, and we set it up with you."),
+        ("Do we pay for the phone?", "Calling from Lottka comes with the seat."),
+    ],
+)
+
+# ---------------------------------------------------------------- mobile
+page(
+    path="/mobile/",
+    title="Recruitment CRM on your phone | Lottka mobile",
+    description="Float candidates, call clients and scan CVs from your phone. The whole recruitment desk, not a login screen. iPhone and Android apps coming soon.",
+    crumb="On your phone",
+    h1="Float a candidate from the train",
+    body="""
+<p class="sub">Most recruitment software gives you a phone app that logs you in and then does very little. Lottka on your phone is the system itself.</p>
+<h2>What you can do</h2>
+<ul>
+<li>Find any candidate, client or contact as you type.</li>
+<li>Call, float, email, add a note or open the CV from one row of buttons on the candidate.</li>
+<li>Float with the formatted CV attached, written in your style.</li>
+<li>Photograph a paper CV, page by page, and it becomes one candidate with one tidy PDF.</li>
+<li>See replies the moment they land, with a notification on your phone.</li>
+</ul>
+<h2>Talk to Lottka</h2>
+<p>Ask it out loud. "What's on today?" "Where could I float my newest candidate?" It answers straight away. Anything that sends an email or changes a record is read back to you and only happens when you tap.</p>
+<h2>Use it today</h2>
+<p>On an iPhone, open app.lottka.com in Safari, tap Share, then Add to Home Screen. Lottka opens full screen with its own icon.</p>
+<h2>Coming soon</h2>
+<p>The Lottka apps for iPhone and Android, with Face ID and fingerprint sign-in and sharing CVs straight into Lottka from your phone.</p>
+""",
+)
+
+# ---------------------------------------------------------------- job posting
+page(
+    path="/job-posting/",
+    title="Recruitment job posting software and careers page | Lottka",
+    description="Put your jobs on your own website with a page per job Google can list. Applications land on the job in your ATS, with your own screening questions.",
+    crumb="Job posting",
+    h1="Your jobs, on your website, from your ATS",
+    body="""
+<p class="sub">Open a job in Lottka and it is on your website. Close it and it comes down. Nothing to copy and paste.</p>
+<h2>A jobs page that looks like yours</h2>
+<p>Your name and logo, with search and filters for location, role and job type. Run several brands? Each desk can carry its own.</p>
+<h2>Built for Google</h2>
+<p>Every job gets its own page carrying the details Google's job search reads, plus a page for each location. Your website is named as the home of the job, so the traffic comes to you.</p>
+<h2>Applications straight onto the job</h2>
+<p>The candidate applies on the job's own form. They land on that job's shortlist in Lottka with their CV, their consent recorded and where they came from. No inbox to sort through.</p>
+<h2>Your own screening questions</h2>
+<p>Up to twelve questions per desk, answered in a few words or by picking from a list. Make the ones that matter compulsory. The answers arrive with the application.</p>
+<h2>Feeds for the job boards</h2>
+<p>One feed per board, picked up by the board a few times a day. Each board approves feeds itself, and some charge agencies, so we tell you which are free where you recruit.</p>
+<h2>Works with your website</h2>
+<p>On WordPress, install the Lottka Jobs plugin and you are live. On any other site, paste in a few lines of code.</p>
+""",
+)
+
+# ---------------------------------------------------------------- sales agent
+page(
+    path="/sales-agent/",
+    title="Recruitment automation that works your desk | Lottka Sales agent",
+    description="An agent inside your recruitment CRM that asks candidates what they want, answers their replies in your style, floats them and chases quiet floats.",
+    crumb="Sales agent",
+    h1="A desk that keeps working when you don't",
+    body="""
+<p class="sub">Switch the Sales agent on for a desk and it works every weekday, in that desk's own time zone.</p>
+<h2>What it does</h2>
+<ul>
+<li>Asks your candidates what they are looking for, including how far they will travel.</li>
+<li>Answers their replies in your writing style, as a normal email conversation.</li>
+<li>Finds the jobs that fit and drafts floats with the formatted CV attached.</li>
+<li>Follows up floats that go quiet, up to three times.</li>
+<li>Thanks candidates who say no and leaves the door open.</li>
+<li>Sends you an email every morning of what it did on each desk.</li>
+</ul>
+<h2>What it looks like on a busy desk</h2>
+<p>On a desk with years of candidates on file, it works through the whole database, not a sample. It writes to the people nobody has spoken to in months, in your style, and answers the ones who come back interested straight away, ahead of everything else in the queue.</p>
+<h2>You stay in charge</h2>
+<p>Everything it writes waits for your approval until you are happy with it. When you trust it, let it send on its own. Switch it off for a desk at any time.</p>
 """,
 )
