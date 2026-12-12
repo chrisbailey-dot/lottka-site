@@ -32,7 +32,7 @@
         { "@type": "Question", "name": "Does it handle temp and contract recruitment?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Shifts, timesheets and pay files are part of the same system." } },
         { "@type": "Question", "name": "Does Lottka work with Claude and ChatGPT?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Connect your own Claude or ChatGPT with one sign-in, then ask it about your clients, candidates and jobs and have it draft a float for you to approve. It is included in every seat." } },
         { "@type": "Question", "name": "Is it Lottka or Lotka?", "acceptedAnswer": { "@type": "Answer", "text": "Lottka, with two t's. People often search for it as Lotka." } },
-        { "@type": "Question", "name": "How is Lottka priced, and how long is the contract?", "acceptedAnswer": { "@type": "Answer", "text": "From £49 a seat a month for the CRM and ATS, month by month or on twelve months. Seats go up and down with your team." } }
+        { "@type": "Question", "name": "How is Lottka priced, and how long is the contract?", "acceptedAnswer": { "@type": "Answer", "text": "£49 a seat a month on a 12-month contract, or £59 a seat month by month, for the CRM and ATS. The extras are priced separately. Seats go up and down with your team." } }
       ] }
     ]
   }
@@ -173,6 +173,9 @@
     .card svg { width: 28px; height: 28px; fill: none; stroke: var(--amber-ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .card h3 { margin-top: 18px; font-size: 21px; font-weight: 650; letter-spacing: -0.02em; }
     .card p { margin-top: 10px; color: var(--slate); font-size: 16px; }
+    .card p a { color: var(--amber-ink); font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .card p a::after { content: " →"; }
+    .rest-note { max-width: 760px; margin-top: 14px; color: var(--muted); font-size: 18px; }
     .also { margin-top: 28px; color: var(--muted); font-size: 16px; }
 
     .who { display: flex; flex-wrap: wrap; gap: 32px 64px; padding-top: 112px; }
@@ -267,7 +270,7 @@
     <section class="hero wrap">
       <p class="kicker">Recruitment CRM and ATS for agencies</p>
       <h1>Get your week back, place more candidates.</h1>
-      <p class="lede">Lottka is a recruitment CRM and ATS that shows you who is hiring and who to call, then writes the email to send in your own voice with the resume attached.</p>
+      <p class="lede">Lottka is a recruitment CRM and ATS that tells you who is hiring and who to call, rings them from the record, writes your floats in your own words and puts your jobs on your own website.</p>
       <div class="actions">
         <a class="button button-navy" href="https://calendar.app.google/Fbe5bd1yNLAABrwk7" target="_blank" rel="noopener">Book a 20-minute demo</a>
         <a class="button button-line" href="/roi/">See what your team gets back</a>
@@ -360,13 +363,39 @@
         </div>
       </section>
 
-      <section class="rest">
-        <h2>And the jobs you pay other software to do.</h2>
+      <section class="rest" id="everything">
+        <h2>Everything Lottka does.</h2>
+        <p class="rest-note">The CRM and ATS is the seat. Business development, outreach, the Sales agent, call notes and temp are added when you want them, and dropped when you don't.</p>
         <div class="cards">
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.500 1.500a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            <h3>Phone calls</h3>
+            <p>Click any number and it rings from your browser. Incoming calls show who is ringing, every call is logged on the right record, and a missed call becomes a call-back task. You keep your own number and phone system. <a href="/phone/">More</a></p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.500"/><path d="M11 18h2"/></svg>
+            <h3>Lottka on your phone</h3>
+            <p>Call, float, email and scan a paper CV from the car or the train, and see replies as they land. The iPhone and Android apps are coming soon. <a href="/mobile/">More</a></p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+            <h3>The Sales agent</h3>
+            <p>Switch it on for a desk and it works every weekday. It asks candidates what they want, answers their replies in your style, floats them and chases floats that go quiet. <a href="/sales-agent/">More</a></p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 7l8 6 8-6"/></svg>
+            <h3>A daily team email</h3>
+            <p>Every morning, what each desk did the day before, in numbers, and what is waiting for you.</p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l16-6v14L3 13z"/><path d="M7 14v4a2 2 0 0 0 4 0v-2"/></svg>
+            <h3>Job posting</h3>
+            <p>Your jobs on your own website, with a page per job that Google can list. Applications land on the job with your own screening questions, and feeds go to the job boards. <a href="/job-posting/">More</a></p>
+          </article>
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg>
             <h3>Meeting notes</h3>
-            <p>After a call, Lottka writes up the notes and next steps on the right client or candidate.</p>
+            <p>After a meeting on Google Meet, Zoom or Teams, Lottka writes up the notes and next steps on the right client or candidate.</p>
           </article>
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6z"/></svg>
@@ -376,17 +405,17 @@
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
             <h3>CV formatting</h3>
-            <p>Drop in a CV and get it back in your agency's branding, with a blind version when you need one. Edit it on screen, then send as a PDF.</p>
-          </article>
-          <article class="card">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l16-6v14L3 13z"/><path d="M7 14v4a2 2 0 0 0 4 0v-2"/></svg>
-            <h3>Job advertising</h3>
-            <p>Post a job once. It goes to your own jobs page, Google for Jobs and your job board feeds, and applications arrive on the shortlist.</p>
+            <p>Drop in a CV, even a scan or a photo, and get it back in your agency's branding, with a blind version when you need one. Edit it on screen, then send as a PDF.</p>
           </article>
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
             <h3>Temp and contract</h3>
-            <p>Shifts, bookings and timesheets beside your permanent desk. Workers log their own hours from a link, and the pay and bill files line up.</p>
+            <p>Shifts, bookings and timesheets beside your permanent desk. Workers log their own hours from a link, and the pay and bill files line up. <a href="/temp-agency-software/">More</a></p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M9 10h6"/><path d="M9 14h6"/><path d="M9 18h3"/></svg>
+            <h3>Placement invoices</h3>
+            <p>Move a candidate to Placed and send the invoice from Lottka, in your own numbering and your client's currency.</p>
           </article>
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.600 5.300 5.900.900-4.200 4.100 1 5.800L12 16.400 6.700 19.100l1-5.800L3.500 9.200l5.900-.900z"/></svg>
@@ -396,12 +425,17 @@
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg>
             <h3>Works with Claude and ChatGPT</h3>
-            <p>Connect your own AI assistant with one sign-in. Ask it about your clients, candidates and jobs, and have it draft a float for you to approve. Included in every seat.</p>
+            <p>Connect your own AI assistant with one sign-in. Ask it about your clients, candidates and jobs, and have it draft a float for you to approve.</p>
           </article>
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg>
             <h3>Chrome extension</h3>
             <p>Save anyone from LinkedIn or any web page into the CRM in one click.</p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1.500"/><rect x="13" y="4" width="8" height="7" rx="1.500"/><rect x="3" y="13" width="8" height="7" rx="1.500"/><rect x="13" y="13" width="8" height="7" rx="1.500"/></svg>
+            <h3>A desk for every market</h3>
+            <p>Each desk keeps its own candidates, mailboxes, phone line and branding, all under one agency.</p>
           </article>
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3 15 0 18"/><path d="M12 3c-3 3-3 15 0 18"/></svg>
@@ -440,9 +474,10 @@
           <p>Bring your clients, contacts, candidates, CVs, jobs, notes and placements from the ATS or CRM you use now. Export it, drop it in, and Lottka files it in the right place. We help with the first import.</p>
         </div>
         <div class="warm">
-          <p class="kicker">Value</p>
-          <h2>One extra placement pays for it.</h2>
-          <p>From £49 a seat a month for the CRM and ATS. Business development, outreach and temp are added separately. <a href="/pricing/">See pricing</a>, or <a href="/roi/">work out what your team gets back</a>.</p>
+          <p class="kicker">A fair software company</p>
+          <h2>If Lottka is good enough, you'll stay.</h2>
+          <p>£49 a seat a month on a 12-month contract, or £59 a seat month by month, for the CRM and ATS. Add a seat when someone joins and remove it when they leave. Turn the extras on when you need them and off when you don't. No two-year lock-ins, and a finished contract simply carries on month by month.</p>
+          <p><a href="/pricing/">See pricing</a>, or <a href="/roi/">work out what your team gets back</a>.</p>
         </div>
       </section>
 
@@ -450,12 +485,12 @@
         <div class="story-box body">
           <div>
             <p class="kicker">Built by a recruiter</p>
-            <h2>I built the system I wish I had.</h2>
+            <h2>The system we wished we had.</h2>
           </div>
           <div>
-            <p>I have been a recruiter for 21 years, and for most of them I wanted one system that found me the work, wrote the emails and kept the records, without five logins and a spreadsheet on the side.</p>
-            <p>It did not exist so I built it, Lottka is the tool I wish I had 10 years ago.</p>
-            <p class="story-end">Chris Bailey, Founder</p>
+            <p>We ran a busy recruitment agency in a previous life, and this is why we have built Lottka.</p>
+            <p>Every tool we paid for did one job. One held the candidates, one found the contacts, one formatted the CVs, one checked the references and one was the phone. None of them talked to each other, and every one of them sent an invoice.</p>
+            <p>Lottka looks like the ATS you already know, so anyone on the team can pick it up on day one. The work that eats a recruiter's week happens underneath it.</p>
           </div>
         </div>
       </section>
@@ -489,7 +524,15 @@
         <dt>Is it Lottka or Lotka?</dt>
         <dd>Lottka, with two t's. People often search for it as Lotka.</dd>
         <dt>How is Lottka priced, and how long is the contract?</dt>
-        <dd>From £49 a seat a month for the CRM and ATS, month by month or on twelve months. Seats go up and down with your team.</dd>
+        <dd>£49 a seat a month on a 12-month contract, or £59 a seat month by month, for the CRM and ATS. The extras are priced separately and we go through them on the demo, so you only pay for what your team will use. Seats go up and down with your team, and a finished contract rolls on month by month.</dd>
+        <dt>Can we keep our phone number?</dt>
+        <dd>Yes. Lottka joins the phone system you already use as one more phone on your line, so your number stays where it is and your desk phones keep ringing. Any hosted phone system that lets you add a SIP device will work, and we set it up with you.</dd>
+        <dt>Is there a mobile app?</dt>
+        <dd>Lottka works on your phone today. On an iPhone, open app.lottka.com in Safari and add it to your Home Screen, and it opens full screen like an app. The iPhone and Android apps are coming soon.</dd>
+        <dt>Can Lottka put our jobs on our website?</dt>
+        <dd>Yes. On WordPress you install our plugin and your jobs page is live. On any other site you paste in a few lines of code. Each job gets its own page that Google's job search can list, and applications go straight onto the job in Lottka.</dd>
+        <dt>Do I have to use the AI?</dt>
+        <dd>No. Lottka looks and works like a traditional ATS, with buttons that do things. The AI runs underneath, drafting in your style and reading CVs.</dd>
       </dl>
     </section>
   </main>
