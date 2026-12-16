@@ -193,6 +193,48 @@ page(
     ],
 )
 
+# ---------------------------------------------------------------- Australia
+page(
+    path="/recruitment-crm-australia/",
+    htmllang="en-AU",
+    title="Recruitment CRM and ATS for Australian agencies · Lottka",
+    description="Lottka is a recruitment CRM and ATS for Australian agencies. A$95 a seat a month on 12 months, or A$115 month by month. Perm, temp and contract.",
+    crumb="Australia",
+    h1="Recruitment CRM and ATS for Australian agencies",
+    modified="2026-12-16",
+    body="""
+<p>Lottka is a recruitment CRM and ATS for agencies placing permanent, temp and contract staff in Australia. It costs A$95 a seat a month on a 12-month contract, or A$115 a seat month by month.</p>
+<p>It also helps you find the work. Each morning it shows you which employers in your market are hiring, who to call and which of your candidates to send.</p>
+<h2>What it costs in Australian dollars</h2>
+<div class="table"><table>
+<tr><th></th><th>12-month contract</th><th>Month by month</th></tr>
+<tr><td>CRM and ATS, per seat</td><td>A$95 a month</td><td>A$115 a month</td></tr>
+<tr><td>Adding and removing seats</td><td colspan="2">Up and down with your team</td></tr>
+<tr><td>When the contract ends</td><td>Rolls on month by month</td><td>No fixed term</td></tr>
+</table></div>
+<p>Business development, outreach, and temp and contract are add-ons. You switch them on and off when you want them, and we quote them on the demo.</p>
+<h2>What comes with every seat</h2>
+<ul>
+<li>Candidates, clients, contacts, jobs and placements on one record.</li>
+<li>CVs and resumes formatted in your agency's branding.</li>
+<li>A Chrome extension that saves people from LinkedIn or any web page.</li>
+<li>Calling from your browser, on the phone system and Australian number you already have.</li>
+<li>A connection to your own Claude or ChatGPT.</li>
+</ul>
+<h2>Desks that keep Australian hours</h2>
+<p>Each desk has its own market and time zone. Run Sydney and Perth as separate desks, or Australia next to New Zealand and the UK, all from one login.</p>
+<h2>Moving in</h2>
+<p>We bring across your candidates with their CVs, your clients, contacts, jobs, notes and placements, and check them with you before you switch. See <a href="/guides/switching-recruitment-crm/">how to switch recruitment CRM without losing data</a>.</p>
+<p>Australian customers have their own <a href="/au/terms/">terms</a> and <a href="/au/privacy/">privacy notice</a>.</p>
+""",
+    faq=[
+        ("How much does a recruitment CRM cost in Australia?", "Prices vary by product and many are only given on quote. Lottka's CRM and ATS is A$95 a seat a month on a 12-month contract, or A$115 a seat month by month. Add-ons are priced separately."),
+        ("Do I have to sign a long contract?", "No. Pay month by month, or take 12 months for the lower price. There are no two-year lock-ins."),
+        ("Does Lottka handle temp and contract recruitment?", "Yes, as an add-on. Shifts, bookings, timesheets and pay files sit on the same candidate and client records."),
+        ("Can we keep our Australian phone number?", "Yes. Lottka joins the phone system you already use as one more phone on your line. Any hosted phone system that lets you add a SIP device will work."),
+    ],
+)
+
 # ---------------------------------------------------------------- Polish
 page(
     path="/pl/",

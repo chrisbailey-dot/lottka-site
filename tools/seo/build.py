@@ -15,6 +15,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SITE = "https://lottka.com"
 DEMO = "https://calendar.app.google/Fbe5bd1yNLAABrwk7"
 TODAY = date.today().isoformat()
+LAUNCHED = "2026-12-12"  # pages without their own "modified" date; set one when a page changes
 
 STYLE = """
     @font-face { font-family: "Inter"; font-weight: 100 900; font-display: swap; src: url("/fonts/inter-latin.woff2") format("woff2"); }
@@ -108,6 +109,7 @@ NAV = {
 
 FOOT = {
     "en": [("/recruitment-crm-small-agency/", "For small agencies"),
+           ("/recruitment-crm-australia/", "Australia"),
            ("/temp-agency-software/", "Temp and contract"), ("/compare/", "Compare"), ("/guides/", "Guides"), ("/videos/", "Videos"),
            ("/pl/", "Polski"), ("/legal/", "Terms and privacy"), ("/security/", "Security"),
            ("mailto:hello@lottka.com", "hello@lottka.com")],
@@ -134,7 +136,7 @@ def schema(p):
         {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]})
     if p.get("kind") == "article":
         graph.append({"@type": "Article", "headline": p["h1"], "description": p["description"],
-                      "datePublished": p.get("published", TODAY), "dateModified": p.get("modified", TODAY),
+                      "datePublished": p.get("published", LAUNCHED), "dateModified": p.get("modified", LAUNCHED),
                       "mainEntityOfPage": url, "inLanguage": p.get("htmllang", "en-GB"),
                       "author": {"@type": "Organization", "name": "Lottka", "url": SITE + "/"},
                       "publisher": {"@type": "Organization", "name": "Lottka", "url": SITE + "/",
@@ -224,15 +226,15 @@ def render(p):
 
 def write_sitemap():
     existing = [
-        ("/", "2026-11-16"), ("/recruitment-crm-small-agency/", "2026-11-24"),
-        ("/starting-a-recruitment-agency/", "2026-11-24"), ("/roi/", "2026-11-16"), ("/pricing/", "2026-11-12"),
+        ("/", "2026-12-16"), ("/recruitment-crm-small-agency/", "2026-12-16"),
+        ("/starting-a-recruitment-agency/", "2026-12-16"), ("/roi/", "2026-11-16"), ("/pricing/", "2026-12-16"),
         ("/security/", "2026-11-02"), ("/au/privacy/", "2026-11-02"), ("/au/terms/", "2026-11-02"),
         ("/eu/privacy/", "2026-11-02"), ("/eu/terms/", "2026-11-02"), ("/legal/", "2026-11-02"),
         ("/legal/dpa/", "2026-11-02"), ("/legal/refunds/", "2026-11-02"), ("/legal/subprocessors/", "2026-11-02"),
         ("/nz/privacy/", "2026-11-02"), ("/nz/terms/", "2026-11-02"), ("/uk/privacy/", "2026-11-02"),
         ("/uk/terms/", "2026-11-02"), ("/us/privacy/", "2026-11-19"), ("/us/terms/", "2026-11-19"),
     ]
-    rows = existing + [(p["path"], p.get("modified", TODAY)) for p in PAGES]
+    rows = existing + [(p["path"], p.get("modified", LAUNCHED)) for p in PAGES]
     try:  # the video library (tools/videos) keeps its pages in the sitemap too
         import importlib.util
         vb = os.path.join(os.path.dirname(__file__), "..", "videos", "build.py")

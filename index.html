@@ -17,25 +17,206 @@
   <meta property="og:image" content="https://lottka.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "WebSite", "@id": "https://lottka.com/#website", "name": "Lottka", "url": "https://lottka.com/" },
-      { "@type": "Organization", "@id": "https://lottka.com/#organization", "name": "Lottka", "url": "https://lottka.com/", "logo": "https://lottka.com/apple-touch-icon.png", "email": "hello@lottka.com" },
-      { "@type": "SoftwareApplication", "name": "Lottka", "alternateName": "Lotka", "url": "https://lottka.com/", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Recruitment CRM and applicant tracking system (ATS)", "operatingSystem": "Web", "description": "Lottka is a recruitment CRM and applicant tracking system (ATS) for recruitment agencies, with business development, email outreach, CV formatting, reference checking, AI meeting notes, job advertising and temp and contract management in one system.", "featureList": ["Recruitment CRM", "Applicant tracking system (ATS)", "Business development and lead finding", "Email outreach and candidate floats", "AI meeting notes", "Claude and ChatGPT connector", "Reference checking", "CV formatting", "Job advertising", "Temp and contract timesheets"], "audience": { "@type": "BusinessAudience", "name": "Recruitment agencies" }, "publisher": { "@id": "https://lottka.com/#organization" } },
-      { "@type": "FAQPage", "mainEntity": [
-        { "@type": "Question", "name": "Is Lottka an ATS or a CRM?", "acceptedAnswer": { "@type": "Answer", "text": "Both. It is an applicant tracking system for your candidates and jobs and a recruitment CRM for your clients and contacts, on one record." } },
-        { "@type": "Question", "name": "What is the difference between an ATS and a recruitment CRM?", "acceptedAnswer": { "@type": "Answer", "text": "An ATS tracks candidates through jobs. A recruitment CRM tracks clients and the work you win from them. Agencies need both, and many products are called one or the other while doing much the same job. Lottka does both in one system." } },
-        { "@type": "Question", "name": "Who is Lottka for?", "acceptedAnswer": { "@type": "Answer", "text": "Recruitment agencies placing permanent, temp or contract staff, in any sector." } },
-        { "@type": "Question", "name": "How is it different from other recruitment agency software?", "acceptedAnswer": { "@type": "Answer", "text": "Most systems track work you have already found. Lottka also finds it, by watching your market and telling you who is hiring and who to call." } },
-        { "@type": "Question", "name": "Can we bring our data from our current system?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Clients, contacts, candidates, CVs, jobs, notes and placements come across, and we help you do it." } },
-        { "@type": "Question", "name": "Does it handle temp and contract recruitment?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Shifts, timesheets and pay files are part of the same system." } },
-        { "@type": "Question", "name": "Does Lottka work with Claude and ChatGPT?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Connect your own Claude or ChatGPT with one sign-in, then ask it about your clients, candidates and jobs and have it draft a float for you to approve. It is included in every seat." } },
-        { "@type": "Question", "name": "Is it Lottka or Lotka?", "acceptedAnswer": { "@type": "Answer", "text": "Lottka, with two t's. People often search for it as Lotka." } },
-        { "@type": "Question", "name": "How is Lottka priced, and how long is the contract?", "acceptedAnswer": { "@type": "Answer", "text": "£49 a seat a month on a 12-month contract, or £59 a seat month by month, for the CRM and ATS. In Australia, A$95 a seat a month on a 12-month contract, or A$115 month by month. The extras are priced separately. Seats go up and down with your team." } }
-      ] }
-    ]
+   "@type": "WebSite",
+   "@id": "https://lottka.com/#website",
+   "name": "Lottka",
+   "url": "https://lottka.com/"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://lottka.com/#organization",
+   "name": "Lottka",
+   "url": "https://lottka.com/",
+   "logo": "https://lottka.com/apple-touch-icon.png",
+   "email": "hello@lottka.com",
+   "sameAs": [
+    "https://www.linkedin.com/company/lottka/",
+    "https://www.youtube.com/@Lottkahq"
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Lottka",
+   "alternateName": "Lotka",
+   "url": "https://lottka.com/",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Recruitment CRM and applicant tracking system (ATS)",
+   "operatingSystem": "Web",
+   "description": "Lottka is a recruitment CRM and applicant tracking system (ATS) for recruitment agencies, with business development, email outreach, CV formatting, reference checking, AI meeting notes, job advertising and temp and contract management in one system.",
+   "featureList": [
+    "Recruitment CRM",
+    "Applicant tracking system (ATS)",
+    "Business development and lead finding",
+    "Email outreach and candidate floats",
+    "AI meeting notes",
+    "Claude and ChatGPT connector",
+    "Reference checking",
+    "CV formatting",
+    "Job advertising",
+    "Temp and contract timesheets"
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Recruitment agencies"
+   },
+   "publisher": {
+    "@id": "https://lottka.com/#organization"
+   },
+   "@id": "https://lottka.com/#software",
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "CRM and ATS seat, 12-month contract",
+     "price": "49",
+     "priceCurrency": "GBP",
+     "eligibleRegion": {
+      "@type": "Country",
+      "name": "GB"
+     },
+     "url": "https://lottka.com/pricing/",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "49",
+      "priceCurrency": "GBP",
+      "unitText": "seat per month"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "CRM and ATS seat, month by month",
+     "price": "59",
+     "priceCurrency": "GBP",
+     "eligibleRegion": {
+      "@type": "Country",
+      "name": "GB"
+     },
+     "url": "https://lottka.com/pricing/",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "59",
+      "priceCurrency": "GBP",
+      "unitText": "seat per month"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "CRM and ATS seat, 12-month contract",
+     "price": "95",
+     "priceCurrency": "AUD",
+     "eligibleRegion": {
+      "@type": "Country",
+      "name": "AU"
+     },
+     "url": "https://lottka.com/pricing/",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "95",
+      "priceCurrency": "AUD",
+      "unitText": "seat per month"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "CRM and ATS seat, month by month",
+     "price": "115",
+     "priceCurrency": "AUD",
+     "eligibleRegion": {
+      "@type": "Country",
+      "name": "AU"
+     },
+     "url": "https://lottka.com/pricing/",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "115",
+      "priceCurrency": "AUD",
+      "unitText": "seat per month"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Lottka an ATS or a CRM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both. It is an applicant tracking system for your candidates and jobs and a recruitment CRM for your clients and contacts, on one record."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between an ATS and a recruitment CRM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An ATS tracks candidates through jobs. A recruitment CRM tracks clients and the work you win from them. Agencies need both, and many products are called one or the other while doing much the same job. Lottka does both in one system."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is Lottka for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Recruitment agencies placing permanent, temp or contract staff, in any sector."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is it different from other recruitment agency software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most systems track work you have already found. Lottka also finds it, by watching your market and telling you who is hiring and who to call."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we bring our data from our current system?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Clients, contacts, candidates, CVs, jobs, notes and placements come across, and we help you do it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it handle temp and contract recruitment?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Shifts, timesheets and pay files are part of the same system."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Lottka work with Claude and ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Connect your own Claude or ChatGPT with one sign-in, then ask it about your clients, candidates and jobs and have it draft a float for you to approve. It is included in every seat."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it Lottka or Lotka?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lottka, with two t's. People often search for it as Lotka."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is Lottka priced, and how long is the contract?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "£49 a seat a month on a 12-month contract, or £59 a seat month by month, for the CRM and ATS. In Australia, A$95 a seat a month on a 12-month contract, or A$115 month by month. The extras are priced separately. Seats go up and down with your team."
+     }
+    }
+   ]
   }
+ ]
+}
   </script>
   <meta name="theme-color" content="#f7f5f0">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -544,6 +725,7 @@
         <nav class="legal" aria-label="Legal">
           <a href="/recruitment-crm-small-agency/">For small agencies</a>
           <a href="/starting-a-recruitment-agency/">Starting an agency</a>
+          <a href="/recruitment-crm-australia/">Australia</a>
           <a href="/temp-agency-software/">Temp and contract</a>
           <a href="/compare/">Compare</a>
           <a href="/guides/">Guides</a>
@@ -554,6 +736,8 @@
           <a href="/legal/dpa/">Data processing</a>
           <a href="/legal/subprocessors/">Sub-processors</a>
           <a href="/security/">Security</a>
+          <a href="https://www.linkedin.com/company/lottka/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.youtube.com/@Lottkahq" target="_blank" rel="noopener">YouTube</a>
           <a href="mailto:hello@lottka.com">hello@lottka.com</a>
         </nav>
       </div>
