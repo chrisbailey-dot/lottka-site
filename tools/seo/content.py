@@ -205,6 +205,8 @@ page(
     body="""
 <p>Lottka is a recruitment CRM and ATS for agencies placing permanent, temp and contract staff in Australia. It costs A$95 a seat a month on a 12-month contract, or A$115 a seat month by month.</p>
 <p>It also helps you find the work. Each morning it shows you which employers in your market are hiring, who to call and which of your candidates to send.</p>
+<h2>Many tools in one, one payment a month</h2>
+<p>A typical agency pays separately for a CRM, a CV formatter, contact finding, outreach, meeting notes and reference checking. Lottka does all of those jobs in one system. You start with the CRM and ATS, add the parts you need, and make one payment a month for what you use.</p>
 <h2>What it costs in Australian dollars</h2>
 <div class="table"><table>
 <tr><th></th><th>12-month contract</th><th>Month by month</th></tr>
@@ -229,6 +231,7 @@ page(
 """,
     faq=[
         ("How much does a recruitment CRM cost in Australia?", "Prices vary by product and many are only given on quote. Lottka's CRM and ATS is A$95 a seat a month on a 12-month contract, or A$115 a seat month by month. Add-ons are priced separately."),
+        ("Can Lottka replace the separate tools we pay for?", "Yes, for most agencies. The CRM and ATS, CV formatting, calling and the Chrome extension come with the seat. Business development, outreach, call notes, and temp and contract are added if you want them. It is one system and one payment a month for what you use."),
         ("Do I have to sign a long contract?", "No. Pay month by month, or take 12 months for the lower price. There are no two-year lock-ins."),
         ("Does Lottka handle temp and contract recruitment?", "Yes, as an add-on. Shifts, bookings, timesheets and pay files sit on the same candidate and client records."),
         ("Can we keep our Australian phone number?", "Yes. Lottka joins the phone system you already use as one more phone on your line. Any hosted phone system that lets you add a SIP device will work."),

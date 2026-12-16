@@ -6,6 +6,8 @@ Sometimes written Lotka.
 
 Lottka is made for recruitment agencies placing permanent, temp or contract staff in any sector, in English and Polish.
 
+Lottka brings the separate tools an agency pays for (CRM, ATS, CV formatting, contact finding, outreach, meeting notes, reference checking) into one system with one monthly payment. The seat covers the CRM and ATS; other modules are added as needed.
+
 ## What it includes
 
 - Recruitment CRM: clients, sites, contacts and terms
